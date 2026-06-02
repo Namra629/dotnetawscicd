@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "JVr3UyP1Z8q7FWHapvtzuPz5bPOxlp47WN66B2N0V1Y=",
+  "Source": "DotNetPipelineApp",
+  "BasePath": "_content/DotNetPipelineApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
